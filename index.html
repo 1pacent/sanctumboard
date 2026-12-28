@@ -1,247 +1,216 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SanctumBoard — Governance, with proof</title>
-  <meta name="description" content="Employ Pam, an AI company secretary who does the governance work. You seal every decision. Your board gains something no portal offers: clarity you can prove — to your funder, your insurer, your regulator." />
-  <meta property="og:title" content="SanctumBoard — Governance, with proof" />
-  <meta property="og:description" content="An AI company secretary does the work. Named humans seal every decision. Everything leaves verifiable proof." />
-  <link rel="stylesheet" href="style.css" />
+  <title>Board Meeting Software with an AI Secretary | SanctumBoard</title>
+  <meta name="description" content="Run board meetings from agenda to minutes in five steps. Pam, your AI company secretary, drafts and your board approves. Built in Australia. See how it works." />
+  <link rel="canonical" href="https://www.sanctumboard.com/" />
+  <meta name="theme-color" content="#0e2947" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SanctumBoard" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:url" content="https://www.sanctumboard.com/" />
+  <meta property="og:title" content="Board Meeting Software with an AI Secretary | SanctumBoard" />
+  <meta property="og:description" content="Run board meetings from agenda to minutes in five steps. Pam, your AI company secretary, drafts and your board approves. Built in Australia. See how it works." />
+  <meta property="og:image" content="https://www.sanctumboard.com/img/share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A SanctumBoard meeting page, with the Chair asked to read a decision aloud" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.sanctumboard.com/#org", "name": "SanctumBoard", "legalName": "1Pacent Pty Ltd", "url": "https://www.sanctumboard.com/", "logo": "https://www.sanctumboard.com/img/share.png"}, {"@type": "WebSite", "@id": "https://www.sanctumboard.com/#site", "url": "https://www.sanctumboard.com/", "name": "SanctumBoard", "publisher": {"@id": "https://www.sanctumboard.com/#org"}}, {"@type": "SoftwareApplication", "name": "SanctumBoard", "url": "https://www.sanctumboard.com/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Board meeting and governance software with an AI company secretary that drafts agendas and minutes for people to approve.", "image": "https://www.sanctumboard.com/img/share.png", "publisher": {"@id": "https://www.sanctumboard.com/#org"}}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- NAV -->
-<nav class="nav">
+<nav class="nav" aria-label="Main">
   <div class="container nav__inner">
-    <a href="#" class="nav__logo">
-      <span class="nav__mark">S</span>
+    <a href="/" class="nav__logo" aria-label="SanctumBoard home">
+      <img src="/favicon.svg" width="30" height="30" alt="" />
       <span class="nav__word">Sanctum<em>Board</em></span>
     </a>
     <ul class="nav__links">
-      <li><a href="#pam">The platform</a></li>
-      <li><a href="#proof">Proof</a></li>
-      <li><a href="#passport">Passport</a></li>
-      <li><a href="#different">Why SanctumBoard</a></li>
-      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="/board-meetings">Meetings</a></li>
+      <li><a href="/ai-company-secretary">Pam</a></li>
+      <li><a href="/board-health">Board Health</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
     </ul>
-    <!-- Safe by default: no trial is promised here. pricing.js upgrades this to
-         the trial wording only once /api/plans confirms one is running. -->
-    <a class="btn btn--solid btn--small" data-cta-trial href="https://demo.sanctumboard.com/start">Get started</a>
+    <a class="btn btn--solid btn--small" data-cta-trial data-cta-short href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
+    <details class="nav__menu">
+      <summary>Menu</summary>
+      <ul>
+        <li><a href="/board-meetings">Meetings</a></li>
+        <li><a href="/ai-company-secretary">Pam</a></li>
+        <li><a href="/board-health">Board Health</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
+      </ul>
+    </details>
   </div>
 </nav>
 
-<!-- HERO -->
+<main id="main">
+
 <header class="hero">
   <div class="container">
-    <p class="eyebrow">For chairs, directors, secretaries and executives</p>
-    <h1>Clarity, for every board.</h1>
-    <p class="hero__lead">
-      SanctumBoard gives your board an AI company secretary — <strong>Pam</strong> — who prepares the meetings,
-      keeps the registers, watches your obligations and hands you the decisions. You approve with a seal.
-      And everything, from her first draft to your final signature, leaves <strong>proof you can share</strong>.
-    </p>
-    <div class="hero__ctas">
-      <a class="btn btn--solid" data-cta-trial href="https://demo.sanctumboard.com/start">Get started →</a>
-      <a class="btn btn--ghost" href="https://demo.sanctumboard.com">See it live</a>
+    <div class="hero__copy">
+      <p class="kicker">Board meeting software with an AI company secretary</p>
+      <h1>Close the meeting. The minutes are already drafted.</h1>
+      <p class="hero__lead">SanctumBoard takes your board from agenda to approved minutes in five clear steps.
+      Pam, your AI company secretary, does the drafting. You make every decision.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--solid" data-cta-trial href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
+        <a class="btn btn--ghost" href="#how">See how it works</a>
+      </div>
+      <p class="terms-line" data-trial-only hidden>The Professional plan, free for <span data-days>30</span> days with <span data-credits>1,000</span> AI credits. No card, and nothing is deleted when it ends.</p>
     </div>
-    <p class="hero__promise">Nothing becomes a record without a named human approval — that is the architecture, not a policy.</p>
-
-    <!-- The one-glance product -->
-    <div class="hero__panel" aria-hidden="true">
-      <div class="panel__bar">
-        <span class="panel__dot"></span><span class="panel__brand">SanctumBoard</span>
-        <span class="panel__tabs"><b>Today</b><i>Boardroom</i><i>Board Health</i><i>Obligations</i><i>Passport</i></span>
-      </div>
-      <div class="panel__body">
-        <div class="panel__pam">
-          <p class="pam__name">● Pam</p>
-          <p class="pam__line">Morning. The August pack is ready — one approval below and it goes to the directors tonight.</p>
-        </div>
-        <div class="panel__cards">
-          <div class="card card--seal">
-            <span class="chip chip--seal">Awaiting your seal</span>
-            <p><strong>Publish the August board pack</strong></p>
-            <span class="btnlet">◉ Approve &amp; seal</span>
-          </div>
-          <div class="card">
-            <span class="chip chip--green">All obligations green</span>
-            <p>Next: AGM notice · 41 days <em>· Corporations Act s 249H</em></p>
-          </div>
-        </div>
-      </div>
+    <div class="hero__shot">
+      <figure><img class="shot" src="/img/meeting-step.webp" width="1500" height="1097" alt="SanctumBoard during a board meeting. The Chair is asked to read a decision aloud, and the agenda shows which items are done." fetchpriority="high" /><figcaption>A real SanctumBoard screen, with example data.</figcaption></figure>
     </div>
   </div>
 </header>
 
-<!-- THE IDEA -->
+<section class="section" id="how">
+  <div class="container">
+    <h2>Five steps, one page</h2>
+    <p class="section__lead">Every meeting follows the same path across the top of the screen, so everyone can see where it is up to and what comes next.</p>
+    <div class="walk" data-walk>
+      <article class="walk__step" id="step-agenda" data-label="Agenda">
+        <div class="walk__text">
+          <p class="walk__n">Step 1: Agenda</p>
+          <h3>Pam drafts the plan</h3>
+          <p>The agenda starts from your last meeting, your Terms of Reference and your yearly work plan. Untick what you don't want, choose who writes each paper, and send it to the Chair to approve.</p>
+        </div>
+        <img class="shot" src="/img/agenda-step.webp" width="998" height="770" alt="The agenda step: Pam's plan for the meeting, with each item ticked, timed and matched to whoever writes its paper" loading="lazy" />
+      </article>
+      <article class="walk__step" id="step-papers" data-label="Papers">
+        <div class="walk__text">
+          <p class="walk__n">Step 2: Papers</p>
+          <h3>See who still owes what</h3>
+          <p>Once the Chair approves the agenda, each writer is emailed for their paper. You can see what has arrived and what hasn't, and remind someone with one press.</p>
+        </div>
+        <img class="shot" src="/img/papers-step.webp" width="1500" height="896" alt="The papers step: two papers asked for, each showing who owes it, when it is due and a Send a reminder button" loading="lazy" />
+      </article>
+      <article class="walk__step" id="step-send" data-label="Send">
+        <div class="walk__text">
+          <p class="walk__n">Step 3: Send</p>
+          <h3>Nothing leaves without you</h3>
+          <p>You see exactly what will be sent and who will receive it. Read each paper, tick it, then send. A paper you leave unticked stays behind.</p>
+        </div>
+        <img class="shot" src="/img/send-step.webp" width="1500" height="877" alt="The send step: the paper to be sent, the three people who will receive it, and a tick box to confirm it has been read" loading="lazy" />
+      </article>
+      <article class="walk__step" id="step-meeting" data-label="Meeting">
+        <div class="walk__text">
+          <p class="walk__n">Step 4: Meeting</p>
+          <h3>One item at a time</h3>
+          <p>Record who is here, who has stepped out, the decision and the vote. Then the Chair reads the decision back to the room before you move on, so nobody argues about it next month.</p>
+        </div>
+        <img class="shot" src="/img/meeting-step.webp" width="1500" height="1097" alt="The meeting step: the Chair is asked to read aloud the decision on a new office lease, carried two for and none against" loading="lazy" />
+      </article>
+      <article class="walk__step" id="step-minutes" data-label="Minutes">
+        <div class="walk__text">
+          <p class="walk__n">Step 5: Minutes</p>
+          <h3>Written when you finish</h3>
+          <p>Close the meeting and the draft minutes are there: who came, what was decided, how the vote went and who does what by when. The Secretary checks them, then the Chair sends them on.</p>
+        </div>
+        <img class="shot" src="/img/minutes-step.webp" width="1500" height="957" alt="The minutes step: draft minutes listing attendance, the decision, the vote result and the action with its owner and due date" loading="lazy" />
+      </article>
+    </div>
+    <p class="more"><a href="/board-meetings">More about running board meetings</a></p>
+  </div>
+</section>
+
+<section class="section section--tint" id="health">
+  <div class="container">
+    <h2>Know where your board stands, and why</h2>
+    <p class="section__lead">Board Health marks every duty now due as met, being worked on or needing attention. Nothing turns green without proof.</p>
+    <figure><img class="shot" src="/img/board-health.webp" width="1600" height="828" alt="Board Health showing a score of 77 out of 100, with rings for governance, risks and compliance and four things that need the board now" loading="lazy" /></figure>
+    <div class="pair">
+      <div>
+        <h3>Press any mark to see the rule behind it</h3>
+        <p>Each one opens the Act or the board rule it comes from, the committee that looks after it, what is on the record, and what to do next.</p>
+        <h3>The rules that apply to you</h3>
+        <p>Choose your country, state and industry when you set up. SanctumBoard brings in matching obligations, each with a link to its source.</p>
+        <p class="more"><a href="/board-health">More about Board Health</a></p>
+      </div>
+      <img class="shot" src="/img/rule-to-proof.webp" width="900" height="907" alt="A trail from the rule, Terms of Reference, to the committee responsible, what is on the record, and the result: needs attention" loading="lazy" />
+    </div>
+  </div>
+</section>
+
 <section class="section" id="pam">
-  <div class="container">
-    <p class="eyebrow">The platform</p>
-    <h2>One secretary. One seal. One source of proof.</h2>
-    <div class="trio">
-      <div class="trio__item">
-        <span class="trio__glyph trio__glyph--sky">P</span>
-        <h3>Pam does the work</h3>
-        <p>Agendas drafted, reports commissioned and chased, packs compiled and distributed, minutes assembled before the
-        room empties, actions tracked, regulators watched. She remembers your board — what each director cares about,
-        what was decided and why — and she works every day, not just before meetings.</p>
-      </div>
-      <div class="trio__item">
-        <span class="trio__glyph trio__glyph--seal">◉</span>
-        <h3>You hold the seal</h3>
-        <p>Pam proposes; a named human approves; <em>then</em> the record exists. Every consequential act — an agenda, a
-        resolution, the minutes — waits for a seal with a name and a time on it. The board keeps its authority and gains
-        a perfect account of exercising it.</p>
-      </div>
-      <div class="trio__item">
-        <span class="trio__glyph trio__glyph--trust">🔗</span>
-        <h3>Everything leaves proof</h3>
-        <p>Every automated step writes a receipt. Every seal joins an append-only, hash-chained ledger, checkpointed
-        daily. Every claim in the product can be pulled open like a thread — from the green tick, back through the work,
-        to the law that required it.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOUR ROOMS -->
-<section class="section section--tint">
-  <div class="container">
-    <p class="eyebrow">A calm place to govern</p>
-    <h2>Four rooms. Nothing to learn.</h2>
-    <p class="section__lead">No module maze. Pam sits beside you in every room, and each room answers a single question.</p>
-    <div class="rooms">
-      <div class="room">
-        <h3>Today</h3>
-        <p class="room__q">“What needs me?”</p>
-        <p>A short queue of moments that need a human — approve, vote, read, sign — and Pam’s account of what she’s done,
-        every line an audit entry. The empty state is the goal: <em>nothing needs you, and here’s the proof.</em></p>
-      </div>
-      <div class="room">
-        <h3>Boardroom</h3>
-        <p class="room__q">“Where is the meeting up to?”</p>
-        <p>Each meeting is one living page — forming, ready, in session, settling, sealed — with the pack read in place,
-        votes cast in place, and minutes drafted the moment the meeting closes.</p>
-      </div>
-      <div class="room">
-        <h3>Board Health</h3>
-        <p class="room__q">“Are we on top of it?”</p>
-        <p>One score and a bar for every Act and standard you answer to. Green means <em>evidenced</em> — never asserted.</p>
-      </div>
-      <div class="room">
-        <h3>Obligations</h3>
-        <p class="room__q">“What do we owe, and when?”</p>
-        <p>Your duty map, generated from your country, state and industry — every duty dated and cited to the instrument
-        that imposes it, with a thread of evidence growing behind it.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- THE THREAD -->
-<section class="section" id="proof">
-  <div class="container section--split">
+  <div class="container pair pair--top">
     <div>
-      <p class="eyebrow">Traceability</p>
-      <h2>Pull any claim like a thread.</h2>
-      <p class="section__lead">Behind every green tick in SanctumBoard is a chain you can open — and so can your auditor.</p>
-      <p class="section__body">Most software asks to be taken at its word. SanctumBoard shows its working: the law, the duty it
-      creates, the receipted run that did the work, the draft Pam wrote, the named seal that made it real, and the hash
-      that locks it into the ledger. Clarity, all the way down.</p>
+      <h2>Ask Pam what you'd ask a company secretary</h2>
+      <p class="section__lead">She knows your papers, your past decisions and the laws and standards loaded for your board. When she relies on an Act she names the section, and when she can't find an answer she says so.</p>
+      <p class="more"><a href="/ai-company-secretary">Meet Pam</a></p>
     </div>
-    <div class="thread" aria-hidden="true">
-      <div class="thread__node"><span class="thread__glyph g--trust">§</span><div><b>Corporations Act 2001 s 347A</b><br/>the instrument, versioned &amp; linked</div></div>
-      <div class="thread__node"><span class="thread__glyph g--sky">📅</span><div><b>Annual solvency resolution</b><br/>the duty — due 31 August</div></div>
-      <div class="thread__node"><span class="thread__glyph g--plain">⚙</span><div><b>Receipt №4821</b><br/>Pam drafted the resolution — recorded</div></div>
-      <div class="thread__node"><span class="thread__glyph g--seal">◉</span><div><b>Sealed — M. Chair, 14 Aug, 09:12</b><br/>the named human approval</div></div>
-      <div class="thread__node"><span class="thread__glyph g--green">✓</span><div><b>Evidenced</b><br/>#a41f09c2… <span class="ok">verified</span></div></div>
+    <ul class="asks">
+      <li>What did we decide about reserves last year?</li>
+      <li>Do we need a special resolution to change the constitution?</li>
+      <li>Who has declared an interest in this supplier?</li>
+      <li>What are our obligations if a director resigns mid-term?</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container pair pair--phone">
+    <div class="phone"><img class="phone__img" src="/img/director-phone.webp" width="640" height="1280" alt="A director's Home page on a phone: one overdue action, a vote to cast and the next paper to read" loading="lazy" /></div>
+    <div>
+      <h2>Directors see what needs them, and nothing else</h2>
+      <p class="section__lead">Open SanctumBoard on a phone and the vote, the next paper and the overdue action are right there. Directors can vote from the first page.</p>
+      <p>Unlimited board members are included on every plan, so the whole board can join from the first day.</p>
     </div>
   </div>
 </section>
 
-<!-- PASSPORT -->
-<section class="section section--navy" id="passport">
+<section class="section" id="proof">
   <div class="container">
-    <p class="eyebrow eyebrow--light">The Governance Passport</p>
-    <h2>Share proof, not promises.</h2>
-    <p class="section__lead section__lead--light">
-      When your funder, insurer, bank or regulator asks about governance, send one link. They see your adherence —
-      and verify it for themselves against your daily-anchored ledger. No data room. No questionnaire. No taking
-      anyone’s word for it.
-    </p>
-    <div class="passport" aria-hidden="true">
-      <div class="passport__head">
-        <span>◉ Governance Passport — Northgate Community Care Ltd</span>
-        <span class="chip chip--green">Ledger integrity verified — 4,218 entries, chain intact</span>
-      </div>
-      <div class="passport__rows">
-        <div><span>Corporations Act 2001</span><span class="bar"><i style="width:88%"></i></span><b>12/13 evidenced</b></div>
-        <div><span>ACNC Governance Standards</span><span class="bar"><i style="width:100%"></i></span><b>6/6 evidenced</b></div>
-        <div><span>Aged Care Quality Standards</span><span class="bar"><i style="width:76%"></i></span><b>19/24 evidenced</b></div>
-      </div>
-      <p class="passport__foot">Scoped · revocable · verifications logged — you see who checked, and when.</p>
+    <h2>When someone asks for proof, send a link</h2>
+    <div class="three">
+      <div><h3>Governance Passport</h3><p>Give a funder, insurer, bank or regulator a private link. They see how your duties stand and that your records are intact. They never see your papers, and you can switch the link off.</p></div>
+      <div><h3>Sealed decisions</h3><p>Directors sign a resolution with the face or fingerprint that unlocks their phone. If the wording changes later, anyone checking can tell.</p></div>
+      <div><h3>A record that can't be quietly edited</h3><p>Approvals and changes go into an append-only log with a name and a time. A daily checkpoint makes any tampering show.</p></div>
     </div>
-    <p class="section__note section__note--light">Passports attest to process adherence and evidence integrity — the board always retains decision authority and judgement.</p>
+    <p class="section__note">The Governance Passport and sealed decisions are part of the Professional plan.</p>
   </div>
 </section>
 
-<!-- DIFFERENTIATION -->
-<section class="section" id="different">
-  <div class="container">
-    <p class="eyebrow">Why SanctumBoard</p>
-    <h2>A different kind of board platform.</h2>
-    <p class="section__lead">Board portals organise your documents, and do it well. SanctumBoard is built for what comes next.</p>
-    <div class="compare">
-      <div class="compare__row compare__row--head"><span>Board portals give you</span><span>SanctumBoard gives you</span></div>
-      <div class="compare__row"><span>A secure place to store packs and minutes</span><span><b>A secretary who produces them</b> — drafted, chased, compiled and distributed, with you approving</span></div>
-      <div class="compare__row"><span>AI that summarises documents</span><span><b>AI that runs the cycle</b> — and structurally cannot write a record without your seal</span></div>
-      <div class="compare__row"><span>Generic good-governance templates</span><span><b>Your actual duties</b> — by country, state and industry, cited to the Act and section, kept current</span></div>
-      <div class="compare__row"><span>An audit log, if you export it</span><span><b>A hash-chained ledger, anchored daily</b> — with a thread from every claim to its evidence</span></div>
-      <div class="compare__row"><span>A report you write about governance</span><span><b>A Passport others verify</b> — adherence your funder or insurer can check independently</span></div>
-    </div>
-    <p class="section__note">Prefer to work without AI? Every action has a manual path, and boards choose their AI posture function by
-    function. The clarity — and the proof — accrue either way.</p>
-  </div>
-</section>
-
-<!-- TRUST FOUNDATIONS -->
 <section class="section section--tint">
   <div class="container">
-    <p class="eyebrow">Built for trust</p>
-    <h2>Principles you can hold us to.</h2>
-    <div class="grid-6">
-      <div class="tenet"><b>The seal is absolute.</b> AI proposes; named humans approve; only then does a record exist.</div>
-      <div class="tenet"><b>Cite, or stay silent.</b> Every claim Pam makes carries its source — or says plainly that evidence is missing.</div>
-      <div class="tenet"><b>No invisible automation.</b> Every automated run leaves a receipt — including the failures.</div>
-      <div class="tenet"><b>Verifiable by outsiders.</b> The ledger is recomputable and checkpointed daily; you never have to be believed.</div>
-      <div class="tenet"><b>Manual mode is first-class.</b> Turn AI off and SanctumBoard remains a complete, calm governance system.</div>
-      <div class="tenet"><b>Your data, governed.</b> Australian residency, per-board isolation, and memory you can inspect and erase.</div>
-    </div>
+    <h2>Your first meeting, today</h2>
+    <ol class="start">
+      <li><h3>Tell us who you are</h3><p>Your organisation, a web address for your board, your name and your email. We send you a sign-in link.</p></li>
+      <li><h3>Choose your country, state and industry</h3><p>Matching obligations appear with their sources. Add your committees and invite your directors.</p></li>
+      <li><h3>Create a meeting</h3><p>Pam's draft agenda is waiting on the first step. Change it, approve it and you're away.</p></li>
+    </ol>
+    <a class="btn btn--solid" data-cta-trial href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
   </div>
 </section>
 
-<!-- PRICING -->
 <section class="section" id="pricing">
   <div class="container">
-    <p class="eyebrow">Pricing</p>
-    <h2>Employ a secretary, not a seat count.</h2>
-    <p class="section__lead">Every plan includes unlimited board members — you’re employing Pam, not licensing logins.</p>
+    <h2>Pay for the board, not for each seat</h2>
+    <p class="section__lead">Every plan includes unlimited board members, the full meeting cycle, all registers and Pam.</p>
 
     <!-- The trial, when it is actually open. Hidden until /api/plans says so,
          because advertising a trial we are not running is a broken promise on
          the first page somebody reads. -->
-    <div class="trialbar" id="trial-banner" hidden>
+    <div class="trialbar" data-trial-only hidden>
       <div>
-        <b>Try the whole thing free for <span data-days>30</span> days.</b>
-        <span>The complete product and <span data-credits>1,000</span> AI credits. No credit card, nothing to cancel, and nothing is deleted when it ends.</span>
+        <b>Try the Professional plan free for <span data-days>30</span> days</b>
+        <span><span data-credits>1,000</span> AI credits. No card, nothing to cancel, and nothing is deleted when it ends.</span>
       </div>
-      <a class="btn btn--solid btn--small" href="https://demo.sanctumboard.com/start?trial=1">Start free trial →</a>
+      <a class="btn btn--solid btn--small" data-cta-trial data-cta-short href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
     </div>
 
     <div class="term-toggle" id="term-toggle" hidden>
       <button type="button" data-term="month" class="termbtn termbtn--on" aria-pressed="true">Monthly</button>
-      <button type="button" data-term="year" class="termbtn" aria-pressed="false">Annual — save 10%</button>
+      <button type="button" data-term="year" class="termbtn" aria-pressed="false">Annual</button>
     </div>
 
     <!-- Filled from demo.sanctumboard.com/api/plans, which reads the same
@@ -250,59 +219,80 @@
     <div class="plans" id="plans">
       <div class="plan plan--loading"><h3>Loading plans…</h3></div>
     </div>
-
-    <p class="section__note" id="pricing-note">Every plan includes unlimited board members. Prices in Australian dollars, excluding GST.</p>
-    <p class="section__note">Advisory and accounting firms: run every board you serve from one console — talk to us about Fleet.</p>
+    <p class="section__note" id="pricing-note">Prices are in Australian dollars and exclude GST.</p>
   </div>
 </section>
 
-<!-- ASSESSMENT BRIDGE -->
-<section class="section section--bridge">
+<section class="section section--tint" id="questions">
+  <div class="container container--narrow">
+    <h2>Questions boards ask</h2>
+    <div class="faq">
+      <details><summary>Do I need a card to try it?</summary><p><span data-trial-only hidden>No. The trial runs for <span data-days>30</span> days with <span data-credits>1,000</span> AI credits, and we don't ask for a card until you decide to continue. </span>When a trial ends your board becomes read-only. Nothing is deleted. Each organisation can take one trial.</p></details>
+      <details><summary>Does Pam make decisions or approve minutes?</summary><p>No. Pam drafts and suggests. A named person approves the agenda, the papers, the minutes and every decision.</p></details>
+      <details><summary>Can we use SanctumBoard without AI?</summary><p>Yes. Turn AI off and the same five steps work. Your Secretary does the drafting instead of Pam.</p></details>
+      <details><summary>Where is our board's information kept?</summary><p>Board papers, records and Pam's answers are stored and processed in Sydney. The one exception is the optional voice feature, which sends the words being spoken to a provider in the United States. Leave it off and board content stays in Australia. See <a href="https://docs.sanctumboard.com/security/overview">our security page</a>.</p></details>
+      <details><summary>Is our information used to train AI?</summary><p>No.</p></details>
+      <details><summary>Which countries does it cover?</summary><p>Australia and the United States. Rules follow the country, state and industry you choose. Coverage is deepest in Australia, and some states have more loaded than others.</p></details>
+      <details><summary>What happens if we use all our AI credits?</summary><p>Pam stops until the allowance renews or you buy more. You are never billed for going over, and meetings, papers and records keep working.</p></details>
+      <details><summary>What is different during a trial?</summary><p>You can ask Pam anything and run real meetings. Work Pam does on a schedule, such as automatic paper reminders, starts when you choose a paid plan. You can still send reminders yourself.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="container bridge">
     <div>
-      <p class="eyebrow">Start with clarity</p>
-      <h2>Where does your board stand on AI?</h2>
-      <p class="section__body">Unsure of how your Board stacks up to AI Governance expectations? 
-        Take the Board AI Governance Assessment powered by the SanctumBoard engine — your maturity, 
-        your applicable laws and standards, and a board-ready roadmap.</p>
+      <h2>Not ready for software? Start with AI governance.</h2>
+      <p class="section__lead">The Board AI Governance Assessment shows how mature your board is on AI, which laws and standards apply, and what to do next.</p>
     </div>
     <div class="bridge__ctas">
-      <a class="btn btn--solid" href="https://assess.sanctumboard.com" target="_blank" rel="noreferrer">Take the assessment ↗</a>
-      <a class="btn btn--ghost" href="https://assess.sanctumboard.com/professional/sample" target="_blank" rel="noreferrer">See a sample report ↗</a>
+      <a class="btn btn--ghost" href="https://assess.sanctumboard.com">Take the assessment</a>
+      <a href="https://assess.sanctumboard.com/professional/sample">See a sample report</a>
     </div>
   </div>
 </section>
 
-<!-- FINAL CTA -->
-<section class="section section--final">
+<section class="section section--navy final">
   <div class="container center">
-    <h2>See your board, clearly.</h2>
-    <p class="section__lead">Fifteen minutes in the live environment says more than any brochure.</p>
-    <a class="btn btn--solid btn--big" href="https://demo.sanctumboard.com">See SanctumBoard Demo →</a>
+    <h2>Run your next board meeting in SanctumBoard</h2>
+    <p class="section__lead section__lead--light">Set up your board, create a meeting and see the agenda Pam drafts for you.</p>
+    <a class="btn btn--light btn--big" data-cta-trial href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
+    <p class="terms-line" data-trial-only hidden>The Professional plan, free for <span data-days>30</span> days with <span data-credits>1,000</span> AI credits. No card, and nothing is deleted when it ends.</p>
   </div>
 </section>
+</main>
 
 <footer class="footer">
   <div class="container footer__inner">
     <div class="footer__brand">
-      <span class="nav__mark">S</span> <b>SanctumBoard</b>
-      <p>Governance, with proof.</p>
+      <b>SanctumBoard</b>
+      <p>Board meetings, records and obligations,<br />with an AI company secretary.</p>
     </div>
     <ul>
-      <li><a href="https://demo.sanctumboard.com">Demo environment</a></li>
-      <li><a href="https://assess.sanctumboard.com" target="_blank" rel="noreferrer">AI governance assessment</a></li>
-      <li><a href="https://docs.sanctumboard.com" target="_blank" rel="noreferrer">Documentation</a></li>
-      <li><a href="terms.html">Terms of Service</a></li>
-      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="/board-meetings">Board meetings</a></li>
+      <li><a href="/ai-company-secretary">AI company secretary</a></li>
+      <li><a href="/board-health">Board Health</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+    </ul>
+    <ul>
+      <li><a href="/not-for-profit-boards">Not-for-profit boards</a></li>
+      <li><a href="/aged-care-boards">Aged care boards</a></li>
+      <li><a href="https://assess.sanctumboard.com">AI governance assessment</a></li>
+    </ul>
+    <ul>
+      <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
+      <li><a href="https://docs.sanctumboard.com">Help and documentation</a></li>
+      <li><a href="/terms">Terms of Service</a></li>
+      <li><a href="/privacy">Privacy Policy</a></li>
     </ul>
   </div>
   <div class="container footer__legal">
     <p>SanctumBoard is a product of <b>1Pacent Pty Ltd</b> · ABN 79 678 368 306 · Victoria, Australia</p>
-    <p>© 2026 1Pacent Pty Ltd · Pam drafts; named humans approve; the board retains decision authority.
-    SanctumBoard provides governance support and evidence — not legal advice or compliance determinations.</p>
+    <p>© 2026 1Pacent Pty Ltd. Pam drafts, named people approve, and the board keeps decision authority.
+    SanctumBoard provides governance support and evidence, not legal advice or compliance determinations.</p>
   </div>
 </footer>
 
-<script src="pricing.js" defer></script>
+<script src="/pricing.js" defer></script>
 </body>
 </html>

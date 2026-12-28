@@ -79,3 +79,7 @@
 
 .legal-foot { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 22px; }
 .legal-foot p { font-size: 13px; color: var(--ink-faint); }
+
+/* Grid children default to min-width:auto, which let a wide table widen the
+   whole page on a phone instead of scrolling in its own box. */
+.legal-layout > * { min-width: 0; }
