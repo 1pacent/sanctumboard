@@ -15,7 +15,7 @@
 
 /* Two columns on desktop: contents beside the document. On a phone the
    contents collapse to the top, which is where they are useful anyway. */
-.legal-layout { display: grid; grid-template-columns: 232px 1fr; gap: 48px; align-items: start; padding: 44px 0 80px; }
+.legal-layout { display: grid; grid-template-columns: 232px 1fr; gap: 48px; align-items: start; padding: 44px 24px 80px; }
 @media (max-width: 900px) { .legal-layout { grid-template-columns: 1fr; gap: 28px; } }
 
 .toc { position: sticky; top: 84px; font-size: 13.5px; }
