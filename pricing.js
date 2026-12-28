@@ -39,7 +39,41 @@
     return Math.round(((full - p.priceAudYear) / full) * 100);
   }
 
-  function planCard(p, term, trial) {
+  function add(parent, tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    node.textContent = text;
+    parent.appendChild(node);
+    return node;
+  }
+
+  /**
+   * What the plan includes, from the same rows the product enforces.
+   *
+   * Only what this plan adds to the one before it: four near-identical lists
+   * hide the difference somebody is trying to find. If a plan ever stops
+   * containing everything in the one below, it lists all of its own instead.
+   */
+  function featureList(card, p, previous) {
+    var features = p.features || [];
+    if (!features.length) return;
+    var has = function (list, key) { return list.some(function (f) { return f.key === key; }); };
+    var before = (previous && previous.features) || [];
+    var builds = before.length > 0 && before.every(function (f) { return has(features, f.key); });
+    if (builds) add(card, "p", "plan__builds", "Everything in " + previous.displayName + ", plus:");
+    var ul = document.createElement("ul");
+    ul.className = "plan__features";
+    features.forEach(function (f) {
+      if (builds && has(before, f.key)) return;
+      // A paid extra must never read as included.
+      var extra = f.addonPriceAud != null;
+      add(ul, "li", extra ? "plan__extra" : "", extra
+        ? "Optional: " + f.name + ", " + money(f.addonPriceAud) + "/mo ex GST" : f.name);
+    });
+    card.appendChild(ul);
+  }
+
+  function planCard(p, term, trial, previous) {
     var card = document.createElement("div");
     card.className = "plan" + (p.key === "professional" ? " plan--feature" : "");
 
@@ -93,21 +127,22 @@
       card.appendChild(cr);
     }
 
+    featureList(card, p, previous);
+
     var cta = document.createElement("a");
     cta.className = "btn btn--small " + (p.key === "professional" ? "btn--solid" : "btn--ghost");
-    cta.style.marginTop = "14px";
     if (p.selfServe === false) {
       cta.href = START + "?plan=" + encodeURIComponent(p.key);
-      cta.textContent = "Talk to us →";
+      cta.textContent = "Talk to us";
     } else if (trial && trial.open) {
       // The trial is the CTA wherever it is available. Somebody who can have
       // the whole product for thirty days without a card should not be asked
       // to choose a billing term first.
       cta.href = START + "?plan=" + encodeURIComponent(p.key) + "&trial=1";
-      cta.textContent = "Start free trial →";
+      cta.textContent = "Start free trial";
     } else {
       cta.href = START + "?plan=" + encodeURIComponent(p.key) + "&term=" + term;
-      cta.textContent = "Get started →";
+      cta.textContent = "Get started";
     }
     card.appendChild(cta);
 
@@ -133,25 +168,38 @@
     var trial = data && data.trial;
     var ctas = document.querySelectorAll("[data-cta-trial]");
     Array.prototype.forEach.call(ctas, function (a) {
+      var small = a.hasAttribute("data-cta-short");
       if (trial && trial.open) {
-        a.textContent = "Start free — " + trial.days + " days, no card →";
-        a.href = START + "?trial=1";
+        a.textContent = small ? "Start free trial" : "Start your free " + trial.days + "-day trial";
+        // The plan is named because the signup page defaults to Essential,
+        // where Board memory, the Passport and sealed decisions are switched
+        // off: a visitor would not find what this site just showed them.
+        a.href = START + "?plan=professional&trial=1";
       } else if (data && !data.signupsOpen) {
-        a.textContent = "Request early access →";
+        a.textContent = small ? "Early access" : "Request early access";
         a.href = START;
       }
     });
+    // Every other mention of the trial. Written hidden into the HTML, so a
+    // failed fetch or a closed trial shows none of them.
+    if (!trial || !trial.open) return;
+    var fill = function (sel, value) {
+      Array.prototype.forEach.call(document.querySelectorAll(sel), function (n) { n.textContent = value; });
+    };
+    fill("[data-days]", trial.days);
+    fill("[data-credits]", Number(trial.credits).toLocaleString());
+    Array.prototype.forEach.call(document.querySelectorAll("[data-trial-only]"), function (n) { n.hidden = false; });
   }
 
   function render(data) {
     var plans = (data && data.plans) || [];
     applyTrialCtas(data);
+    var mount = el("plans");
+    if (!mount) return; // Only the home page has the price list.
     if (!plans.length) return fallback();
 
-    var mount = el("plans");
     var toggle = el("term-toggle");
     var note = el("pricing-note");
-    var banner = el("trial-banner");
     var term = "month";
 
     // Only offer the toggle if some plan can actually be bought annually.
@@ -161,7 +209,7 @@
 
     function draw() {
       mount.innerHTML = "";
-      plans.forEach(function (p) { mount.appendChild(planCard(p, term, data.trial)); });
+      plans.forEach(function (p, i) { mount.appendChild(planCard(p, term, data.trial, plans[i - 1])); });
       if (toggle) {
         Array.prototype.forEach.call(toggle.querySelectorAll("button"), function (b) {
           var on = b.getAttribute("data-term") === term;
@@ -178,16 +226,9 @@
       });
     }
 
-    if (banner && data.trial && data.trial.open) {
-      banner.hidden = false;
-      banner.querySelector("[data-days]").textContent = data.trial.days;
-      banner.querySelector("[data-credits]").textContent = Number(data.trial.credits).toLocaleString();
-      banner.querySelector("a").href = START + "?plan=professional&trial=1";
-    }
-
     if (note) {
       note.textContent = data.signupsOpen
-        ? "Every plan includes unlimited board members. Prices in Australian dollars, excluding GST."
+        ? "Prices are in Australian dollars and exclude GST."
         : "We are taking on boards a few at a time. Leave your details and we will come to you first.";
     }
 
@@ -207,9 +248,8 @@
     p.textContent = "Our plans and prices are shown on the signup page, where they are read from the same catalogue we bill from.";
     var a = document.createElement("a");
     a.className = "btn btn--solid btn--small";
-    a.style.marginTop = "14px";
     a.href = START;
-    a.textContent = "View plans →";
+    a.textContent = "View plans";
     box.appendChild(h); box.appendChild(p); box.appendChild(a);
     mount.appendChild(box);
   }
@@ -221,6 +261,63 @@
       .catch(fallback);
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
-  else start();
+  /**
+   * The five meeting steps as tabs. The HTML is five plain sections in order,
+   * so without this script, or for a search engine, everything is still there.
+   */
+  function walkthrough(root) {
+    var panels = Array.prototype.slice.call(root.querySelectorAll(".walk__step"));
+    var bar = document.createElement("div");
+    bar.className = "walk__tabs";
+    bar.setAttribute("role", "tablist");
+    bar.setAttribute("aria-label", "The five steps of a meeting");
+
+    function show(n, focus) {
+      panels.forEach(function (panel, i) {
+        var tab = bar.children[i], on = i === n;
+        panel.hidden = !on;
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.tabIndex = on ? 0 : -1;
+        if (on && focus) tab.focus();
+      });
+    }
+
+    panels.forEach(function (panel, i) {
+      var tab = document.createElement("button");
+      tab.type = "button";
+      tab.id = "tab-" + panel.id;
+      tab.setAttribute("role", "tab");
+      tab.setAttribute("aria-controls", panel.id);
+      add(tab, "span", "walk__num", String(i + 1));
+      add(tab, "span", "", panel.getAttribute("data-label"));
+      tab.addEventListener("click", function () { show(i); });
+      tab.addEventListener("keydown", function (e) {
+        var last = panels.length - 1;
+        var to = { ArrowRight: i === last ? 0 : i + 1, ArrowLeft: i === 0 ? last : i - 1, Home: 0, End: last }[e.key];
+        if (to === undefined) return;
+        e.preventDefault();
+        show(to, true);
+      });
+      bar.appendChild(tab);
+      panel.setAttribute("role", "tabpanel");
+      panel.setAttribute("aria-labelledby", tab.id);
+
+      if (i < panels.length - 1) {
+        var next = add(panel.querySelector(".walk__text"), "button", "walk__next", "Next: " + panels[i + 1].getAttribute("data-label"));
+        next.type = "button";
+        next.addEventListener("click", function () { show(i + 1, true); });
+      }
+    });
+    root.insertBefore(bar, root.firstChild);
+    root.classList.add("walk--tabs");
+    show(0);
+  }
+
+  function ready() {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-walk]"), walkthrough);
+    start();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ready);
+  else ready();
 })();
