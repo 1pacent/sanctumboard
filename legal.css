@@ -30,6 +30,7 @@
 .doc { max-width: 720px; }
 .doc h2 { font-size: clamp(21px, 2.6vw, 26px); margin-top: 44px; scroll-margin-top: 84px; }
 .doc h2:first-of-type { margin-top: 0; }
+.doc .plain + h2:first-of-type { margin-top: 28px; }
 .doc h3 { font-size: 15.5px; margin-top: 26px; color: var(--trust-ink); }
 .doc p { font-size: 15.5px; color: var(--ink-soft); margin-top: 12px; }
 .doc p strong, .doc li strong { color: var(--ink); }
