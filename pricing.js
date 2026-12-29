@@ -228,7 +228,7 @@
 
     if (note) {
       note.textContent = data.signupsOpen
-        ? "Prices are in Australian dollars and exclude GST."
+        ? "Prices are in Australian dollars and exclude GST, which only Australian boards pay. A board in the United States pays no GST, and its card is charged in US dollars at the day's rate."
         : "We are taking on boards a few at a time. Leave your details and we will come to you first.";
     }
 
