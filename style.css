@@ -158,7 +158,7 @@ figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 10px; }
   .walk__tabs button { flex-direction: column; gap: 4px; padding: 10px 2px; font-size: 13px; }
   .walk__num { flex: none; width: 30px; }
   /* Small screens show the left of the picture larger, not all of it tiny. */
-  .walk .shot, .hero .shot { aspect-ratio: 1; object-fit: cover; object-position: left top; }
+  .walk .shot, .hero .shot, .shot--near { aspect-ratio: 1; object-fit: cover; object-position: left top; }
 }
 
 /* Questions to put to Pam */
