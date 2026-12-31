@@ -12,18 +12,34 @@
 </head>
 <body>
 
-<nav class="nav">
+<nav class="nav" aria-label="Main">
   <div class="container nav__inner">
-    <a href="/" class="nav__logo">
+    <a href="/" class="nav__logo" aria-label="SanctumBoard home">
       <img src="/favicon.svg" width="30" height="30" alt="" />
       <span class="nav__word">Sanctum<em>Board</em></span>
     </a>
     <ul class="nav__links">
+      <li><a href="/board-health">Board Health</a></li>
+      <li><a href="/board-papers">Board papers</a></li>
+      <li><a href="/board-paper-review">Paper reviews</a></li>
       <li><a href="/board-meetings">Meetings</a></li>
-      <li><a href="/#pricing">Pricing</a></li>
-      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="/security">Security</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
     </ul>
-    <a class="btn btn--solid btn--small" href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
+    <a class="btn btn--solid btn--small" data-cta-trial data-cta-short href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
+    <details class="nav__menu">
+      <summary>Menu</summary>
+      <ul>
+        <li><a href="/board-health">Board Health</a></li>
+        <li><a href="/board-papers">Board papers</a></li>
+        <li><a href="/board-paper-review">Paper reviews</a></li>
+        <li><a href="/board-meetings">Meetings</a></li>
+        <li><a href="/security">Security</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
+      </ul>
+    </details>
   </div>
 </nav>
 
@@ -364,7 +380,7 @@
 
     <h2 id="disputes">15. Disputes and governing law</h2>
     <p>If something goes wrong, email
-    <a href="mailto:hello@sanctumboard.com">hello@sanctumboard.com</a> and say what happened and what
+    <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a> and say what happened and what
     you want. We will each try in good faith to settle it for at least <strong>30 days</strong> before
     starting a court case. Either of us may ask for a mediator, with the cost shared equally. This does not
     stop anyone asking a court for something urgent, or going to a regulator or an ombudsman.</p>
@@ -399,14 +415,14 @@
       unreasonably refused. We may pass them to a buyer of our business that takes on all of our promises. We
       will tell you at least 30 days before, and you may cancel.</li>
       <li>Not acting on a breach straight away does not give up the right to.</li>
-      <li>We send notices to the Secretary's email address. Send yours to hello@sanctumboard.com.</li>
+      <li>We send notices to the Secretary's email address. Send yours to support@sanctumboard.com.</li>
       <li>Clauses 2, 7 to 9 and 11 to 17 continue after a subscription ends.</li>
     </ul>
 
     <h2 id="contact">Contact</h2>
     <p><strong>1Pacent Pty Ltd</strong> · ABN 79 678 368 306<br />
     Victoria, Australia<br />
-    <a href="mailto:hello@sanctumboard.com">hello@sanctumboard.com</a></p>
+    <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a></p>
 
     <div class="legal-foot">
       <p>Version 2.0 · Effective 29 December 2026. See also our
@@ -419,21 +435,36 @@
 <footer class="footer">
   <div class="container footer__inner">
     <div class="footer__brand">
-      <span class="nav__mark">S</span> <b>SanctumBoard</b>
-      <p>Governance, with proof.</p>
+      <b>SanctumBoard</b>
+      <p>Board papers, meetings and legal duties,<br />with the proof kept together.</p>
+      <p><a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a></p>
     </div>
     <ul>
-      <li><a href="/">Home</a></li>
-      <li><a href="https://demo.sanctumboard.com">Demo environment</a></li>
-      <li><a href="https://assess.sanctumboard.com" target="_blank" rel="noreferrer">AI governance assessment</a></li>
+      <li><a href="/board-health">Board Health report</a></li>
+      <li><a href="/board-papers">Board papers</a></li>
+      <li><a href="/board-paper-review">Board paper reviews</a></li>
+      <li><a href="/board-meetings">Board meetings and minutes</a></li>
+      <li><a href="/ai-company-secretary">Pam, AI company secretary</a></li>
+    </ul>
+    <ul>
+      <li><a href="/pricing">Plans and pricing</a></li>
+      <li><a href="/switch">Moving from another board portal</a></li>
+      <li><a href="/not-for-profit-boards">Not-for-profit boards</a></li>
+      <li><a href="/aged-care-boards">Aged care boards</a></li>
+      <li><a href="https://assess.sanctumboard.com">AI governance assessment</a></li>
+    </ul>
+    <ul>
+      <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
+      <li><a href="https://docs.sanctumboard.com">Help and documentation</a></li>
+      <li><a href="/security">Security and privacy</a></li>
       <li><a href="/terms">Terms of Service</a></li>
       <li><a href="/privacy">Privacy Policy</a></li>
     </ul>
   </div>
   <div class="container footer__legal">
     <p>SanctumBoard is a product of <b>1Pacent Pty Ltd</b> · ABN 79 678 368 306 · Victoria, Australia</p>
-    <p>© 2026 1Pacent Pty Ltd · Pam drafts; named humans approve; the board retains decision authority.
-    SanctumBoard provides governance support and evidence — not legal advice or compliance determinations.</p>
+    <p>© 2026 1Pacent Pty Ltd. Pam drafts, named people approve, and the board keeps decision authority.
+    SanctumBoard provides governance support and evidence, not legal advice or compliance determinations.</p>
   </div>
 </footer>
 

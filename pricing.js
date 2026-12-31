@@ -191,11 +191,63 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-trial-only]"), function (n) { n.hidden = false; });
   }
 
+  /**
+   * A note that is only true until something is on every board's plan. It is
+   * written visible into the HTML and goes when the plan list shows the
+   * feature, so a failed fetch leaves the cautious wording.
+   */
+  function applyUntil(plans) {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-until]"), function (n) {
+      var key = n.getAttribute("data-until");
+      n.hidden = plans.length > 0 && plans.every(function (p) {
+        return (p.features || []).some(function (f) { return f.key === key; });
+      });
+    });
+  }
+
+  /** Every feature against every plan somebody can buy, from the same rows as the cards. */
+  function compare(plans) {
+    var mount = el("compare");
+    if (!mount) return;
+    var buyable = plans.filter(function (p) { return p.selfServe !== false; });
+    var rows = [];
+    buyable.forEach(function (p) {
+      (p.features || []).forEach(function (f) {
+        if (!rows.some(function (r) { return r.key === f.key; })) rows.push(f);
+      });
+    });
+    if (!rows.length) return;
+    // Paid extras last, so nobody has to pick them out of what is included.
+    rows = rows.filter(function (r) { return r.addonPriceAud == null; }).concat(rows.filter(function (r) { return r.addonPriceAud != null; }));
+    var table = document.createElement("table"), head = table.createTHead().insertRow(), body = table.createTBody();
+    add(head, "th", "", "What you get").scope = "col";
+    buyable.forEach(function (p) { add(head, "th", "", p.displayName).scope = "col"; });
+    function row(name, about, cell) {
+      var tr = body.insertRow(), th = add(tr, "th", "", name);
+      th.scope = "row";
+      if (about) add(th, "small", "", about);
+      buyable.forEach(function (p) { var c = cell(p); add(tr, "td", c === "Yes" ? "yes" : "", c); });
+    }
+    row("Members", "", function () { return "Unlimited"; });
+    row("AI credits each month", "", function (p) { return p.includedCredits ? p.includedCredits.toLocaleString() : "No"; });
+    rows.forEach(function (r) {
+      row(r.name, r.description, function (p) {
+        var f = (p.features || []).filter(function (x) { return x.key === r.key; })[0];
+        if (!f) return "No";
+        return f.addonPriceAud == null ? "Yes" : "Extra, " + money(f.addonPriceAud) + "/mo ex GST";
+      });
+    });
+    mount.appendChild(table);
+    el("compare-section").hidden = false;
+  }
+
   function render(data) {
     var plans = (data && data.plans) || [];
     applyTrialCtas(data);
+    applyUntil(plans);
+    compare(plans);
     var mount = el("plans");
-    if (!mount) return; // Only the home page has the price list.
+    if (!mount) return; // Only the home and pricing pages have the price list.
     if (!plans.length) return fallback();
 
     var toggle = el("term-toggle");
@@ -227,8 +279,9 @@
     }
 
     if (note) {
-      note.textContent = data.signupsOpen
-        ? "Prices are in Australian dollars and exclude GST, which only Australian boards pay. A board in the United States pays no GST, and its card is charged in US dollars at the day's rate."
+      var prices = "Prices are in Australian dollars and exclude GST, which only Australian boards pay. A board in the United States pays no GST, and its card is charged in US dollars at the day's rate.";
+      note.textContent = data.signupsOpen ? prices
+        : data.trial && data.trial.open ? "Start with a free trial today. We are opening paid plans to boards a few at a time, and nothing is deleted when a trial ends. " + prices
         : "We are taking on boards a few at a time. Leave your details and we will come to you first.";
     }
 
