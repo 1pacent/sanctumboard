@@ -67,8 +67,9 @@
       if (builds && has(before, f.key)) return;
       // A paid extra must never read as included.
       var extra = f.addonPriceAud != null;
-      add(ul, "li", extra ? "plan__extra" : "", extra
+      var li = add(ul, "li", extra ? "plan__extra" : "", extra
         ? "Optional: " + f.name + ", " + money(f.addonPriceAud) + "/mo ex GST" : f.name);
+      if (f.soon) { li.appendChild(document.createTextNode(" ")); add(li, "span", "tag", "Coming soon"); }
     });
     card.appendChild(ul);
   }
@@ -192,14 +193,36 @@
   }
 
   /**
-   * A note that is only true until something is on every board's plan. It is
-   * written visible into the HTML and goes when the plan list shows the
-   * feature, so a failed fetch leaves the cautious wording.
+   * Announced and not yet switched on. Each is shown as "Coming soon" on its
+   * plans until the feed lists that key, and then the feed's own row takes over.
+   */
+  var SOON = [
+    { key: "paper_helpers", after: "paper_review", name: "Paper helpers for each function",
+      description: "Finance, risk, people and more: each drafts a board paper from the writer's own files. Uses AI credits." },
+    { key: "own_agents", plans: ["professional", "enterprise"], name: "Create up to 5 AI agents of your own",
+      description: "Agents set up for your own board's work." }
+  ];
+  function addSoon(plans) {
+    SOON.forEach(function (s) {
+      if (plans.some(function (p) { return (p.features || []).some(function (f) { return f.key === s.key; }); })) return;
+      plans.forEach(function (p) {
+        if (s.plans && s.plans.indexOf(p.key) < 0) return;
+        var list = p.features = p.features || [], at = list.length;
+        list.forEach(function (f, i) { if (f.key === s.after) at = i + 1; });
+        list.splice(at, 0, { key: s.key, name: s.name, description: s.description, soon: true });
+      });
+    });
+  }
+
+  /**
+   * A note that is only true until a plan includes something. It is written
+   * visible into the HTML and goes when the plan list shows the feature, so a
+   * failed fetch leaves the cautious wording.
    */
   function applyUntil(plans) {
     Array.prototype.forEach.call(document.querySelectorAll("[data-until]"), function (n) {
       var key = n.getAttribute("data-until");
-      n.hidden = plans.length > 0 && plans.every(function (p) {
+      n.hidden = plans.some(function (p) {
         return (p.features || []).some(function (f) { return f.key === key; });
       });
     });
@@ -234,6 +257,7 @@
       row(r.name, r.description, function (p) {
         var f = (p.features || []).filter(function (x) { return x.key === r.key; })[0];
         if (!f) return "No";
+        if (f.soon) return "Soon";
         return f.addonPriceAud == null ? "Yes" : "Extra, " + money(f.addonPriceAud) + "/mo ex GST";
       });
     });
@@ -245,6 +269,7 @@
     var plans = (data && data.plans) || [];
     applyTrialCtas(data);
     applyUntil(plans);
+    addSoon(plans);
     compare(plans);
     var mount = el("plans");
     if (!mount) return; // Only the home and pricing pages have the price list.

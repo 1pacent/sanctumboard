@@ -14,8 +14,9 @@ Static HTML + CSS (no build step). Deploys anywhere that serves files:
   mark trial text `data-trial-only hidden` and it appears only while trials are open.
 - Trial buttons ask for the Professional plan, because that is where every feature shown here is included.
 - That feed only answers `sanctumboard.com`, so previews show "See current pricing" and "Get started".
-- `data-until="feature_key"` marks a note that disappears once every plan in the feed lists that feature.
-  The paper helper note uses it.
+- `data-until="feature_key"` marks a "Coming soon" tag that disappears once a plan in the feed lists that
+  feature. `SOON` in `pricing.js` does the same on the plan cards. Two keys use it: `paper_helpers` and
+  `own_agents`. Whoever releases those features only has to put that key on the plan.
 - `img/` holds real product screens with example data. Replace them when the product changes.
 - Adding a page? Add it to `sitemap.xml` and the footers.
 

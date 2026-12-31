@@ -47,7 +47,7 @@
   <div class="container">
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Version <b>2.1</b> · Published <b>29 December 2026</b> · Effective <b>12 January 2027</b> · For customers everywhere</p>
+    <p class="meta">Version <b>2.2</b> · Published <b>31 December 2026</b> · Effective <b>12 January 2027</b> · For customers everywhere</p>
   </div>
 </header>
 
@@ -199,7 +199,8 @@
           <tr><td><b>Backups</b></td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
           <tr><td><b>Billing details</b></td><td>Stripe</td><td><span class="pill pill--os">Overseas</span></td></tr>
           <tr><td><b>Signup contact details and account activity</b></td><td>HubSpot</td><td><span class="pill pill--os">Overseas</span></td></tr>
-          <tr><td><b>Optional services your board turns on</b><br />voice, Teams or Zoom</td><td>See <a href="#overseas">clause 8</a></td><td><span class="pill pill--os">Overseas</span></td></tr>
+          <tr><td><b>Talk to Pam</b><br />optional voice calls. No audio is kept</td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Teams or Zoom</b><br />only if your board connects its own account</td><td>See <a href="#overseas">clause 8</a></td><td>Set by your account</td></tr>
         </tbody>
       </table>
     </div>
@@ -247,7 +248,7 @@
           <tr><td><b>Vercel</b></td><td>Application hosting</td><td>Data in transit through functions pinned to Sydney</td><td><span class="pill pill--au">Sydney</span> · US company</td></tr>
           <tr><td><b>Stripe</b></td><td>Payments and subscriptions</td><td>Billing contact and payment details. <b>No board content.</b></td><td><span class="pill pill--os">Overseas</span></td></tr>
           <tr><td><b>HubSpot</b></td><td>Enquiries and customer records</td><td>Signup contact details and account activity. <b>No board content.</b></td><td><span class="pill pill--os">United States</span></td></tr>
-          <tr><td><b>ElevenLabs</b><br />only if voice is on</td><td>Speech for the optional voice feature</td><td>What you say to Pam, and the text she speaks. <b>This can include board content.</b></td><td><span class="pill pill--os">United States</span></td></tr>
+          <tr><td><b>Deepgram</b><br />only if your board adds Talk to Pam</td><td>Turning speech into words, and Pam's answers into speech</td><td>What you say to Pam, and the words she speaks. <b>This can include board content.</b> We keep no audio, and we tell Deepgram not to train on it.</td><td><span class="pill pill--au">Sydney</span> · US company</td></tr>
           <tr><td><b>Microsoft Teams or Zoom</b><br />only if your board connects it</td><td>Meetings and transcripts</td><td>What is needed to work with your own Microsoft or Zoom account, which stays under your agreement with them</td><td>Set by your account</td></tr>
         </tbody>
       </table>
@@ -285,14 +286,16 @@
 
     <h3>Optional services — only if you turn them on</h3>
     <ul>
-      <li><strong>Voice (ElevenLabs, United States).</strong> When you talk to
-      Pam or have her read aloud, your speech and the spoken text go to
-      ElevenLabs. We do not control which country it processes them in.</li>
       <li><strong>Microsoft Teams and Zoom.</strong> If your board connects
       one, information passes between SanctumBoard and your own account.</li>
     </ul>
-    <p>Boards that need everything kept in Australia should leave these
-    off.</p>
+    <p>If you need everything kept in Australia, check where your own Teams or
+    Zoom account keeps its data before you connect it.</p>
+
+    <h3>Talk to Pam: speech stays in Sydney</h3>
+    <p>Speech is processed by Deepgram's service in Sydney. Deepgram is a
+    US company, and it processes its billing details, such as how long a call
+    lasted, in the United States. Those details hold no board content.</p>
 
     <h3>Vercel — a note on the difference</h3>
     <p>Our application runs on Vercel with its compute pinned to Sydney, so
@@ -448,7 +451,7 @@
     <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a></p>
 
     <div class="legal-foot">
-      <p>Version 2.1 · Published 29 December 2026 · Effective 12 January 2027. Version 1.0 applies until then, and we will send you a copy on request. See also our
+      <p>Version 2.2 · Published 31 December 2026 · Effective 12 January 2027. Version 1.0 applies until then, and we will send you a copy on request. See also our
       <a href="/terms">Terms of Service</a>.</p>
     </div>
 
