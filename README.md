@@ -19,6 +19,19 @@ Static HTML + CSS (no build step). Deploys anywhere that serves files:
 - `img/` holds real product screens with example data. Replace them when the product changes.
 - `professional.html` explains what the Professional plan adds. When a feature joins or leaves that plan, change it there too.
 - Adding a page? Add it to `sitemap.xml` and the footers.
+- No email address goes on any page. Link to `/contact`, or `/contact?about=security` to choose the topic
+  (`help`, `plans`, `billing`, `privacy`, `security`, `other`).
+
+## The contact form
+
+`contact.html` and `contact.js` are the page. `api/contact.mjs` runs on Vercel in Sydney, checks the "I'm not a
+robot" puzzle and saves the message in a private AWS store. SB HQ (`1pacent/sb-hq`) collects it from there.
+Nothing about support runs in the product.
+
+It needs three settings in Vercel, Production: `CONTACT_FORM_SECRET`, `CONTACT_BUCKET` and `AWS_ROLE_ARN`.
+Until they are there it tells visitors it isn't working. `SETUP.md` in `sb-hq` has the steps.
+
+Test it with `node --test tests/*.mjs`.
 
 Related properties:
 - Live product: https://demo.sanctumboard.com

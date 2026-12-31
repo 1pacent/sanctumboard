@@ -47,7 +47,7 @@
   <div class="container">
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Version <b>2.3</b> · Published <b>31 December 2026</b> · Effective <b>12 January 2027</b> · For customers everywhere</p>
+    <p class="meta">Version <b>2.4</b> · Published <b>1 January 2027</b> · Effective <b>12 January 2027</b> · For customers everywhere</p>
   </div>
 </header>
 
@@ -134,6 +134,14 @@
     billing details — handled by Stripe, so we never see or store card
     numbers.</p>
 
+    <h3>When you contact us</h3>
+    <p>Your name, email address, organisation and what you write. An AI
+    assistant reads your message, sorts it and drafts a reply. It can answer
+    simple how-to questions by itself, and every email it writes says so. A
+    person answers anything about billing, access, privacy, security or the
+    law. You can ask for a person at any time. Please don't send us board
+    papers.</p>
+
     <h3>When you use SanctumBoard</h3>
     <ul>
       <li><strong>Board content you provide</strong> — papers, agendas,
@@ -197,6 +205,7 @@
           <tr><td><b>Application compute</b></td><td>Sydney, Australia<br />(functions pinned to <code>syd1</code>)</td><td><span class="pill pill--au">Australia</span></td></tr>
           <tr><td><b>Outbound email</b></td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
           <tr><td><b>Backups</b></td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Messages you send us</b><br />read by AI on AWS Bedrock in Sydney. The company that made the AI model never receives them</td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
           <tr><td><b>Billing details</b></td><td>Stripe</td><td><span class="pill pill--os">Overseas</span></td></tr>
           <tr><td><b>Signup contact details and account activity</b></td><td>HubSpot</td><td><span class="pill pill--os">Overseas</span></td></tr>
           <tr><td><b>Talk to Pam</b><br />optional voice calls. No audio is kept</td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
@@ -249,6 +258,7 @@
           <tr><td><b>Neon</b></td><td>Managed Postgres database</td><td>Board records</td><td><span class="pill pill--au">Sydney</span></td></tr>
           <tr><td><b>Vercel</b></td><td>Application hosting</td><td>Data in transit through functions pinned to Sydney</td><td><span class="pill pill--au">Sydney</span> · US company</td></tr>
           <tr><td><b>Stripe</b></td><td>Payments and subscriptions</td><td>Billing contact and payment details. <b>No board content.</b></td><td><span class="pill pill--os">Overseas</span></td></tr>
+          <tr><td><b>The company that hosts our support desk</b></td><td>The server our support desk runs on</td><td>Messages you send us and our replies. <b>No board content</b>, unless you put it in a message.</td><td><span class="pill pill--au">Sydney</span></td></tr>
           <tr><td><b>HubSpot</b></td><td>Enquiries and customer records</td><td>Signup contact details and account activity. <b>No board content.</b></td><td><span class="pill pill--os">United States</span></td></tr>
           <tr><td><b>Deepgram</b><br />only if your board adds Talk to Pam</td><td>Turning speech into words, and Pam's answers into speech</td><td>What you say to Pam, and the words she speaks. <b>This can include board content.</b> We keep no audio, and we tell Deepgram not to train on it.</td><td><span class="pill pill--au">Sydney</span> · US company</td></tr>
           <tr><td><b>Microsoft Teams or Zoom</b><br />only if your board connects it</td><td>Meetings and transcripts</td><td>What is needed to work with your own Microsoft or Zoom account, which stays under your agreement with them</td><td>Set by your account</td></tr>
@@ -356,13 +366,15 @@
       tax and corporations law requires.</li>
       <li><strong>Enquiry records</strong> — kept while there is a genuine
       prospect of doing business, and removed on request.</li>
+      <li><strong>Messages you send us</strong> — for 12 months after the last
+      one, then deleted. Copies made for safety go within another 35 days.</li>
     </ul>
 
     <h2 id="rights">11. Your rights</h2>
     <p>You may ask us to <strong>access</strong> the personal information we
     hold about you, <strong>correct</strong> it, <strong>export</strong> it in
-    a usable format, or <strong>delete</strong> it, wherever you live. Email
-    <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a> and we
+    a usable format, or <strong>delete</strong> it, wherever you live. Use our
+    <a href="/contact?about=privacy">contact page</a> and we
     will respond within 30 days, at no charge. We may first need to check that
     you are who you say you are.</p>
     <p>Two honest limits, stated here rather than discovered later:</p>
@@ -381,8 +393,8 @@
     </ul>
 
     <h2 id="regions">12. Where you live</h2>
-    <p>These rights are on top of clause 11. Email
-    <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a> to use
+    <p>These rights are on top of clause 11. Use our
+    <a href="/contact?about=privacy">contact page</a> for
     any of them. Using them will never cost you more or get you a worse
     service.</p>
 
@@ -446,8 +458,8 @@
     notify that organisation so it can meet its own obligations.</p>
 
     <h2 id="complaints">15. Complaints</h2>
-    <p>If you think we have mishandled your personal information, email
-    <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a>. We will
+    <p>If you think we have mishandled your personal information, tell us through our
+    <a href="/contact?about=privacy">contact page</a>. We will
     acknowledge within 5 business days and respond substantively within 30
     days.</p>
     <p>If you are not satisfied with our response, you may complain to the
@@ -464,10 +476,10 @@
     <h2 id="contact">Contact</h2>
     <p><strong>1Pacent Pty Ltd</strong> · ABN 79 678 368 306<br />
     Victoria, Australia<br />
-    <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a></p>
+    <a href="/contact?about=privacy">Contact us</a></p>
 
     <div class="legal-foot">
-      <p>Version 2.3 · Published 31 December 2026 · Effective 12 January 2027. Version 1.0 applies until then, and we will send you a copy on request. See also our
+      <p>Version 2.4 · Published 1 January 2027 · Effective 12 January 2027. Version 1.0 applies until then, and we will send you a copy on request. See also our
       <a href="/terms">Terms of Service</a>.</p>
     </div>
 
@@ -479,7 +491,7 @@
     <div class="footer__brand">
       <b>SanctumBoard</b>
       <p>Board papers, meetings and legal duties,<br />with the proof kept together.</p>
-      <p><a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a></p>
+      <p><a href="/contact">Contact us</a></p>
     </div>
     <ul>
       <li><a href="/board-health">Board Health report</a></li>
