@@ -17,6 +17,7 @@ Static HTML + CSS (no build step). Deploys anywhere that serves files:
 - `data-when="feature_key"` (written with `hidden`) shows text once a plan in the feed lists that feature. Own
   agents use `own_agents`: whoever releases them only has to put that key on the Professional plan.
 - `img/` holds real product screens with example data. Replace them when the product changes.
+- `professional.html` explains what the Professional plan adds. When a feature joins or leaves that plan, change it there too.
 - Adding a page? Add it to `sitemap.xml` and the footers.
 
 Related properties:
