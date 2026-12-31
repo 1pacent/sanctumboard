@@ -292,7 +292,3 @@ figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 10px; }
   .compare thead th, .compare tr:first-child th { font-size: 12px; }
   .compare small { display: none; }
 }
-
-/* Announced, not yet switched on. Goes when the plan list shows it. */
-.tag { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 3px 10px; border-radius: 999px; background: #fdf0d2; color: #6b4700; font: 600 12.5px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0; white-space: nowrap; }
-.tag[hidden] { display: none; }
