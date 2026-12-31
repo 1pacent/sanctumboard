@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Board Governance Dashboard and Compliance Tracking | SanctumBoard</title>
-  <meta name="description" content="See every board duty that is met, in progress or late, for the whole organisation or one committee. Each one traces back to the Act or board rule behind it." />
+  <title>Board Health Report: Legal Duties and Proof | SanctumBoard</title>
+  <meta name="description" content="A board compliance report linked to the laws for your country, state and industry. See which duties are met, which need attention, and the proof for each." />
   <link rel="canonical" href="https://www.sanctumboard.com/board-health" />
   <meta name="theme-color" content="#0e2947" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -12,15 +12,15 @@
   <meta property="og:site_name" content="SanctumBoard" />
   <meta property="og:locale" content="en_AU" />
   <meta property="og:url" content="https://www.sanctumboard.com/board-health" />
-  <meta property="og:title" content="Board Governance Dashboard and Compliance Tracking | SanctumBoard" />
-  <meta property="og:description" content="See every board duty that is met, in progress or late, for the whole organisation or one committee. Each one traces back to the Act or board rule behind it." />
+  <meta property="og:title" content="Board Health Report: Legal Duties and Proof | SanctumBoard" />
+  <meta property="og:description" content="A board compliance report linked to the laws for your country, state and industry. See which duties are met, which need attention, and the proof for each." />
   <meta property="og:image" content="https://www.sanctumboard.com/img/share.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="A SanctumBoard meeting page, with the Chair asked to read a decision aloud" />
+  <meta property="og:image:alt" content="The SanctumBoard Board Health report, linking each law to the committee that looks after it and the proof on record" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="/style.css" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SanctumBoard", "item": "https://www.sanctumboard.com/"}, {"@type": "ListItem", "position": 2, "name": "Board Health", "item": "https://www.sanctumboard.com/board-health"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is the score worked out?", "acceptedAnswer": {"@type": "Answer", "text": "It is the share of duties now due that are met with proof on the record. Duties that aren't due yet are left out. Committees are added together duty by duty, so one weak committee isn't hidden by an average."}}, {"@type": "Question", "name": "Who can see it?", "acceptedAnswer": {"@type": "Answer", "text": "The Chair and Secretary see the whole organisation. Members see the committees they belong to."}}, {"@type": "Question", "name": "What happens when a law changes?", "acceptedAnswer": {"@type": "Answer", "text": "We check the sources behind your duties every day. When one changes, your Secretary gets an email that names the source and the duties resting on it, with a link to read it. We tell you that it changed. What it means for your board is for you or your adviser to decide."}}, {"@type": "Question", "name": "Does the report use AI credits?", "acceptedAnswer": {"@type": "Answer", "text": "No. The report and the daily law check use no AI credits, and both are on every plan."}}, {"@type": "Question", "name": "Is this legal advice, or a finding that we comply?", "acceptedAnswer": {"@type": "Answer", "text": "No. It shows the evidence on your record against the duties loaded for you. It can't confirm that you comply, and our summaries of the law don't replace the source or your lawyer."}}, {"@type": "Question", "name": "We are in a state or industry that isn't listed. Can we still use it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. National duties for your legal structure still apply, and your own rules, such as Terms of Reference and the yearly work plan, still count."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SanctumBoard", "item": "https://www.sanctumboard.com/"}, {"@type": "ListItem", "position": 2, "name": "Board Health report", "item": "https://www.sanctumboard.com/board-health"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -32,20 +32,24 @@
       <span class="nav__word">Sanctum<em>Board</em></span>
     </a>
     <ul class="nav__links">
+      <li><a href="/board-health" aria-current="page">Board Health</a></li>
+      <li><a href="/board-papers">Board papers</a></li>
+      <li><a href="/board-paper-review">Paper reviews</a></li>
       <li><a href="/board-meetings">Meetings</a></li>
-      <li><a href="/ai-company-secretary">Pam</a></li>
-      <li><a href="/board-health" aria-current=page>Board Health</a></li>
-      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/security">Security</a></li>
+      <li><a href="/pricing">Pricing</a></li>
       <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
     </ul>
     <a class="btn btn--solid btn--small" data-cta-trial data-cta-short href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
     <details class="nav__menu">
       <summary>Menu</summary>
       <ul>
+        <li><a href="/board-health" aria-current="page">Board Health</a></li>
+        <li><a href="/board-papers">Board papers</a></li>
+        <li><a href="/board-paper-review">Paper reviews</a></li>
         <li><a href="/board-meetings">Meetings</a></li>
-        <li><a href="/ai-company-secretary">Pam</a></li>
-        <li><a href="/board-health">Board Health</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/security">Security</a></li>
+        <li><a href="/pricing">Pricing</a></li>
         <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
       </ul>
     </details>
@@ -54,62 +58,106 @@
 
 <main id="main">
 
-<header class="hero hero--sub">
+<header class="hero">
   <div class="container">
     <div class="hero__copy">
-      <h1>See your duties, and the proof behind them</h1>
-      <p class="hero__lead">Board Health turns your meetings, minutes, risks and obligations into one picture. To be marked as met, a duty needs something on the record to support it.</p>
-      <div class="hero__ctas"><a class="btn btn--solid" data-cta-trial href="https://demo.sanctumboard.com/start?plan=professional">Get started</a></div>
+      <p class="kicker">Board Health report</p>
+      <h1>See every duty your board has, and the proof behind it</h1>
+      <p class="hero__lead">Each law that applies to you is matched to the committee that looks after it and the evidence on your record. One page tells the board what is met, what is under way and what needs attention now.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--solid" data-cta-trial href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
+        <a class="btn btn--ghost" href="#coverage">See which laws are covered</a>
+      </div>
       <p class="terms-line" data-trial-only hidden>The Professional plan, free for <span data-days>30</span> days with <span data-credits>1,000</span> AI credits. No card, and nothing is deleted when it ends.</p>
     </div>
-    <div class="hero__shot"><figure><img class="shot" src="/img/board-health.webp" width="1600" height="828" alt="Board Health showing a score of 77 out of 100 across governance, risks and compliance" loading="lazy" /><figcaption>The whole organisation at a glance. Example data.</figcaption></figure></div>
+    <div class="hero__shot">
+      <figure><img class="shot" src="/img/rule-map.webp" width="1400" height="1046" alt="A map from each law through the committee that looks after it to whether the duty is met, being worked on or needs attention" fetchpriority="high" /><figcaption>From the law, to the committee, to where it stands. Example data.</figcaption></figure>
+    </div>
   </div>
 </header>
 
 <section class="section">
   <div class="container">
-<div class="pair">
-      <div>
-        <h2>Follow any mark back to its rule</h2>
-        <p class="section__lead">Press a mark and you see four things: the rule, who looks after it, what is on the record and where it stands. Then read the source or open the record from the same place.</p>
-        <p>That trail answers the question every auditor asks: how do you know?</p>
-      </div>
-      <img class="shot" src="/img/rule-to-proof.webp" width="900" height="907" alt="A trail from the committee's Terms of Reference to what is on the record and the result" loading="lazy" />
+    <h2>From the law to the proof, in four steps</h2>
+    <p class="section__lead">Auditors, regulators and funders all ask the same thing: how do you know? Press any duty to see the answer.</p>
+    <div class="pair">
+      <ol class="trail">
+        <li><h3>The rule</h3><p>The Act, standard or regulator it comes from, with a link to the source. Your own Terms of Reference count too.</p></li>
+        <li><h3>Who looks after it</h3><p>The board or committee responsible, and when it is due.</p></li>
+        <li><h3>What is on the record</h3><p>The minutes, report, decision or register entry that supports it.</p></li>
+        <li><h3>Where it stands</h3><p>Met with proof, being worked on, needs attention or not due yet, and what to do next.</p></li>
+      </ol>
+      <img class="shot" src="/img/rule-to-proof.webp" width="791" height="696" alt="A trail from the rule, to the committee responsible, to what is on the record, and the result: a quarterly quality report was asked for and has not been received" loading="lazy" />
     </div>
   </div>
 </section>
 
 <section class="section section--tint">
   <div class="container">
-<h2>Look at one committee, or all of them</h2>
-    <p class="section__lead">Choose a committee to see it alone, or press several to add them together.</p>
-    <figure><img class="shot" src="/img/committees.webp" width="1600" height="467" alt="Five committees, each with its own health score from 42 to 100" loading="lazy" /></figure>
+    <h2>One score you can explain</h2>
+    <p class="section__lead">The score covers governance, risks and compliance. A duty with nothing on the record can't be marked as met, so the number means something when you quote it.</p>
+    <figure><img class="shot" src="/img/board-health.webp" width="1600" height="770" alt="Rings showing governance, risks and compliance, with a score of 76 out of 100 and three things that need the board now" loading="lazy" /></figure>
+    <div class="three">
+      <div><h3>What needs the board now</h3><p>The most pressing duties come first, with the next step beside each one.</p></div>
+      <div><h3>One committee, or all of them</h3><p>Choose a committee to see it alone, or press several to add them together.</p></div>
+      <div><h3>Getting better or worse</h3><p>See how the position has moved since earlier dates, so progress shows.</p></div>
+    </div>
+    <figure class="gap"><img class="shot" src="/img/committees.webp" width="1600" height="455" alt="Five committees, each with its own health score" loading="lazy" /></figure>
+  </div>
+</section>
+
+<section class="section" id="law-check">
+  <div class="container">
+    <div class="pair">
+      <div>
+        <h2>The law is checked every day</h2>
+        <p class="section__lead">Duties go out of date when the law changes and nobody notices. SanctumBoard checks the sources behind yours daily.</p>
+        <p>You can see how many sources are being watched, when they were last checked, and whether the check is running. If a source changes, your Secretary is emailed with the duties that rest on it.</p>
+        <p>It is on every plan and uses no AI credits.</p>
+      </div>
+      <img class="shot" src="/img/law-check.webp" width="1282" height="717" alt="A panel headed Laws and guidance, checked every day. It is watching 24 sources and shows one change to an Act with the two duties that rest on it" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="coverage">
+  <div class="container">
+    <h2>Duties matched to your country, state and industry</h2>
+    <p class="section__lead">You choose your country, state, industry and legal structure when you set up. These are the areas we hold today.</p>
+    <div class="cover">
+      <div><h3>Australia</h3><ul class="ticks"><li>Companies under the Corporations Act 2001</li><li>Registered charities (ACNC)</li><li>Aged care providers, including residential care</li><li>NDIS providers</li><li>Health services and hospitals</li><li>Universities and other higher education providers</li><li>Banks, insurers and superannuation trustees</li><li>Incorporated associations in New South Wales and Victoria</li></ul></div>
+      <div><h3>United States</h3><ul class="ticks"><li>Federal tax-exempt nonprofits (IRS)</li><li>Companies reporting to the SEC</li><li>Hospitals and nursing homes</li><li>Organisations handling health information (HIPAA)</li><li>Schools, colleges and universities</li><li>Non-bank financial institutions</li><li>Nonprofits in California, Delaware, Florida, New York and Texas</li></ul></div>
+    </div>
+    <p class="section__note">Some areas have more loaded than others. If yours isn't listed, the national duties for your legal structure and your own rules still work. Ask us about a state or industry at <a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a>.</p>
   </div>
 </section>
 
 <section class="section">
-  <div class="container">
-<h2>Obligations that match your organisation</h2>
-    <div class="three">
-      <div><h3>Country, state and industry</h3><p>Your choices decide which obligations appear. You can choose Australia or the United States today.</p></div>
-      <div><h3>Linked to the source</h3><p>Each obligation names the Act, standard or rule it comes from.</p></div>
-      <div><h3>Your own rules too</h3><p>Terms of Reference and the yearly work plan count as well, so a missed committee meeting shows up.</p></div>
-    </div>
-    <p class="section__note">Some states and industries have more loaded than others. Board Health supports your board's judgement. It is not legal advice or a finding that you comply.</p>
+  <div class="container container--narrow">
+    <h2>Show someone outside the board</h2>
+    <p class="section__lead">On the Professional plan, a Governance Passport is a private link for a funder, insurer, bank or regulator. They see how your duties stand on your record. They never see your papers.</p>
+    <p>You choose when it expires, you can switch it off, and you can see when it was opened.</p>
   </div>
 </section>
 
 <section class="section section--tint">
   <div class="container container--narrow">
-<h2>Show someone outside the board</h2>
-    <p class="section__lead">With the Professional plan you can issue a Governance Passport: a private link that shows a funder, insurer, bank or regulator how your duties stand on your record, and whether its checks for changes have passed. They never see your papers. You choose when it expires, you can switch it off, and you can see when it was opened.</p>
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details><summary>How is the score worked out?</summary><p>It is the share of duties now due that are met with proof on the record. Duties that aren't due yet are left out. Committees are added together duty by duty, so one weak committee isn't hidden by an average.</p></details>
+      <details><summary>Who can see it?</summary><p>The Chair and Secretary see the whole organisation. Members see the committees they belong to.</p></details>
+      <details><summary>What happens when a law changes?</summary><p>We check the sources behind your duties every day. When one changes, your Secretary gets an email that names the source and the duties resting on it, with a link to read it. We tell you that it changed. What it means for your board is for you or your adviser to decide.</p></details>
+      <details><summary>Does the report use AI credits?</summary><p>No. The report and the daily law check use no AI credits, and both are on every plan.</p></details>
+      <details><summary>Is this legal advice, or a finding that we comply?</summary><p>No. It shows the evidence on your record against the duties loaded for you. It can't confirm that you comply, and our summaries of the law don't replace the source or your lawyer.</p></details>
+      <details><summary>We are in a state or industry that isn't listed. Can we still use it?</summary><p>Yes. National duties for your legal structure still apply, and your own rules, such as Terms of Reference and the yearly work plan, still count.</p></details>
+    </div>
   </div>
 </section>
 
 <section class="section section--navy final">
   <div class="container center">
     <h2>See where your board stands</h2>
-    <p class="section__lead section__lead--light">Choose your country, state and industry, and your obligations are there to start on.</p>
+    <p class="section__lead section__lead--light">Set up your board and look at the duties already listed for an organisation like yours.</p>
     <a class="btn btn--light btn--big" data-cta-trial href="https://demo.sanctumboard.com/start?plan=professional">Get started</a>
     <p class="terms-line" data-trial-only hidden>The Professional plan, free for <span data-days>30</span> days with <span data-credits>1,000</span> AI credits. No card, and nothing is deleted when it ends.</p>
   </div>
@@ -120,15 +168,19 @@
   <div class="container footer__inner">
     <div class="footer__brand">
       <b>SanctumBoard</b>
-      <p>Board meetings, records and obligations,<br />with an AI company secretary.</p>
+      <p>Board papers, meetings and legal duties,<br />with the proof kept together.</p>
+      <p><a href="mailto:support@sanctumboard.com">support@sanctumboard.com</a></p>
     </div>
     <ul>
-      <li><a href="/board-meetings">Board meetings</a></li>
-      <li><a href="/ai-company-secretary">AI company secretary</a></li>
-      <li><a href="/board-health">Board Health</a></li>
-      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/board-health">Board Health report</a></li>
+      <li><a href="/board-papers">Board papers</a></li>
+      <li><a href="/board-paper-review">Board paper reviews</a></li>
+      <li><a href="/board-meetings">Board meetings and minutes</a></li>
+      <li><a href="/ai-company-secretary">Pam, AI company secretary</a></li>
     </ul>
     <ul>
+      <li><a href="/pricing">Plans and pricing</a></li>
+      <li><a href="/switch">Moving from another board portal</a></li>
       <li><a href="/not-for-profit-boards">Not-for-profit boards</a></li>
       <li><a href="/aged-care-boards">Aged care boards</a></li>
       <li><a href="https://assess.sanctumboard.com">AI governance assessment</a></li>
@@ -136,6 +188,7 @@
     <ul>
       <li><a href="https://demo.sanctumboard.com">Sign in</a></li>
       <li><a href="https://docs.sanctumboard.com">Help and documentation</a></li>
+      <li><a href="/security">Security and privacy</a></li>
       <li><a href="/terms">Terms of Service</a></li>
       <li><a href="/privacy">Privacy Policy</a></li>
     </ul>

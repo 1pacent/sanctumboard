@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.sanctumboard.com/</loc></url>
-  <url><loc>https://www.sanctumboard.com/board-meetings</loc></url>
-  <url><loc>https://www.sanctumboard.com/ai-company-secretary</loc></url>
-  <url><loc>https://www.sanctumboard.com/board-health</loc></url>
-  <url><loc>https://www.sanctumboard.com/not-for-profit-boards</loc></url>
-  <url><loc>https://www.sanctumboard.com/aged-care-boards</loc></url>
-  <url><loc>https://www.sanctumboard.com/privacy</loc></url>
-  <url><loc>https://www.sanctumboard.com/terms</loc></url>
+  <url><loc>https://www.sanctumboard.com/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/board-health</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/board-papers</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/board-paper-review</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/board-meetings</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/ai-company-secretary</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/security</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/pricing</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/switch</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/not-for-profit-boards</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/aged-care-boards</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/privacy</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.sanctumboard.com/terms</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
