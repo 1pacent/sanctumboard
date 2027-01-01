@@ -63,7 +63,7 @@
 
     <noscript><p class="form__told">This form needs JavaScript. Please turn it on in your browser and reload the page.</p></noscript>
 
-    <form id="contact" class="form" novalidate>
+    <form id="contact" class="form" method="post" novalidate>
       <p id="told" class="form__told" role="alert" hidden></p>
       <label for="c-name">Your name</label>
       <input id="c-name" name="name" autocomplete="name" maxlength="100" required />
@@ -85,7 +85,7 @@
       <p id="c-hint" class="form__hint">Please don't include board papers, passwords or card numbers.</p>
       <div class="form__trap" aria-hidden="true"><label for="c-website">Leave this empty</label><input id="c-website" name="website" tabindex="-1" autocomplete="off" /></div>
       <label class="form__check"><input type="checkbox" name="robot" /> <span>I'm not a robot</span> <em id="robot-state" role="status"></em></label>
-      <button class="btn btn--solid btn--big">Send</button>
+      <button class="btn btn--solid btn--big" disabled>Send</button>
       <p class="form__hint">An AI assistant reads your message first and may answer simple questions. A person handles the rest. Your message is kept in Australia. See our <a href="/privacy">Privacy Policy</a>.</p>
     </form>
 

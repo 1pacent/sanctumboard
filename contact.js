@@ -1,7 +1,8 @@
 /* The contact form. See api/contact.mjs for how the check works. */
 (function () {
   var form = document.getElementById("contact"), robot = form.elements.robot, button = form.querySelector("button"), told = document.getElementById("told"), state = document.getElementById("robot-state");
-  var solved = null, working = null;
+  // tried: what was last sent with this puzzle. A puzzle can save one message only.
+  var solved = null, working = null, tried = null;
 
   function tell(text, field) {
     told.textContent = text;
@@ -29,6 +30,7 @@
 
   function check() {
     solved = null;
+    tried = null;
     if (!robot.checked) { state.textContent = ""; return; }
     state.textContent = "Checking…";
     var mine = working = solve().then(function (s) {
@@ -51,8 +53,13 @@
     button.disabled = true;
     button.textContent = "Sending…";
     try {
+      var words = JSON.stringify([f.name.value, f.email.value, f.org.value, f.topic.value, f.message.value]);
+      // The last try may have been saved without us hearing back. The same words are safe to send again, but
+      // changed words need a new puzzle, or the old message would be kept and the change lost.
+      if (tried !== null && tried !== words) check();
       if (!solved) await working;
       if (!solved) return;
+      tried = words;
       var r = await fetch("/api/contact", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name: f.name.value, email: f.email.value, org: f.org.value, topic: f.topic.value, message: f.message.value, website: f.website.value, puzzle: solved }),
@@ -74,6 +81,9 @@
       button.textContent = "Send";
     }
   });
+
+  // Only now can the form be sent: without this script it would do nothing useful.
+  button.disabled = false;
 
   // Links elsewhere on the site can choose the topic: /contact?about=security
   var about = new URLSearchParams(location.search).get("about");
