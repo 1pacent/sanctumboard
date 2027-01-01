@@ -47,7 +47,7 @@
   <div class="container">
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Version <b>2.4</b> · Published <b>1 January 2027</b> · Effective <b>12 January 2027</b> · For customers everywhere</p>
+    <p class="meta">Version <b>2.5</b> · Published <b>1 January 2027</b> · Effective <b>12 January 2027</b> · For customers everywhere</p>
   </div>
 </header>
 
@@ -85,10 +85,10 @@
     <div class="promise">
       <p><strong>Your board's content is kept in Australia, wherever
       you are.</strong> Papers, minutes, decisions, registers, board memory and
-      every AI request Pam makes are stored and processed in Sydney. Content
+      every AI request Pam makes are stored and processed in Australia. Content
       goes elsewhere only if your board turns on an optional service, listed in
-      <a href="#overseas">clause 8</a>. AI inference runs in
-      <b>ap-southeast-2</b> and Australian residency is enforced by our cloud
+      <a href="#overseas">clause 8</a>. AI runs only in
+      Australia, and that is enforced by our cloud
       permissions, not only by our code — the credential is scoped so an
       overseas region would be refused, not merely avoided.</p>
     </div>
@@ -199,16 +199,16 @@
           <tr><th>What</th><th>Where</th><th>Residency</th></tr>
         </thead>
         <tbody>
-          <tr><td><b>Board records and documents</b><br />papers, minutes, decisions, registers</td><td>Sydney, Australia<br />(<code>ap-southeast-2</code>)</td><td><span class="pill pill--au">Australia</span></td></tr>
-          <tr><td><b>AI inference</b><br />every request Pam makes</td><td>Sydney, Australia<br />AWS Bedrock, Australian inference profile</td><td><span class="pill pill--au">Australia</span></td></tr>
-          <tr><td><b>Board memory</b><br />what Pam remembers about your board</td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
-          <tr><td><b>Application compute</b></td><td>Sydney, Australia<br />(functions pinned to <code>syd1</code>)</td><td><span class="pill pill--au">Australia</span></td></tr>
-          <tr><td><b>Outbound email</b></td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
-          <tr><td><b>Backups</b></td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
-          <tr><td><b>Messages you send us</b><br />read by AI on AWS Bedrock in Sydney. The company that made the AI model never receives them</td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Board records and documents</b><br />papers, minutes, decisions, registers</td><td>Australia<br />AWS and Neon</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>AI inference</b><br />every request Pam makes</td><td>Australia<br />AWS Bedrock, Australian inference profile</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Board memory</b><br />what Pam remembers about your board</td><td>Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Application compute</b></td><td>Australia<br />Vercel</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Outbound email</b></td><td>Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Backups</b></td><td>Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Messages you send us</b><br />read by AI on AWS Bedrock in Australia. The company that made the AI model never receives them</td><td>Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
           <tr><td><b>Billing details</b></td><td>Stripe</td><td><span class="pill pill--os">Overseas</span></td></tr>
           <tr><td><b>Signup contact details and account activity</b></td><td>HubSpot</td><td><span class="pill pill--os">Overseas</span></td></tr>
-          <tr><td><b>Talk to Pam</b><br />optional voice calls. No audio is kept</td><td>Sydney, Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Talk to Pam</b><br />optional voice calls. No audio is kept</td><td>Australia</td><td><span class="pill pill--au">Australia</span></td></tr>
           <tr><td><b>Phone notifications</b><br />only if you turn them on</td><td>Apple, Google, Mozilla or Microsoft, depending on your device. See <a href="#overseas">clause 8</a></td><td><span class="pill pill--os">Overseas</span></td></tr>
           <tr><td><b>Papers you keep to read without internet</b><br />only if you choose to</td><td>Your own phone, tablet or computer</td><td>Wherever your device is</td></tr>
           <tr><td><b>Teams or Zoom</b><br />only if your board connects its own account</td><td>See <a href="#overseas">clause 8</a></td><td>Set by your account</td></tr>
@@ -223,7 +223,7 @@
 
     <h2 id="ai-data">6. AI and your board's content</h2>
     <p>Pam runs on Anthropic's Claude models through <strong>AWS Bedrock in
-    Sydney</strong>. Bedrock is a service of AWS: your content is sent to the
+    Australia</strong>. Bedrock is a service of AWS: your content is sent to the
     model, the answer comes back, and it is not retained by the model provider
     or used to improve any model.</p>
     <ul>
@@ -254,13 +254,13 @@
           <tr><th>Provider</th><th>What for</th><th>What they get</th><th>Where</th></tr>
         </thead>
         <tbody>
-          <tr><td><b>Amazon Web Services</b></td><td>AI inference, document storage, email delivery, backups</td><td>Board content, at rest and in transit</td><td><span class="pill pill--au">Sydney</span></td></tr>
-          <tr><td><b>Neon</b></td><td>Managed Postgres database</td><td>Board records</td><td><span class="pill pill--au">Sydney</span></td></tr>
-          <tr><td><b>Vercel</b></td><td>Application hosting</td><td>Data in transit through functions pinned to Sydney</td><td><span class="pill pill--au">Sydney</span> · US company</td></tr>
+          <tr><td><b>Amazon Web Services</b></td><td>AI inference, document storage, email delivery, backups</td><td>Board content, at rest and in transit</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Neon</b></td><td>Managed Postgres database</td><td>Board records</td><td><span class="pill pill--au">Australia</span></td></tr>
+          <tr><td><b>Vercel</b></td><td>Application hosting</td><td>Data in transit through servers in Australia</td><td><span class="pill pill--au">Australia</span> · US company</td></tr>
           <tr><td><b>Stripe</b></td><td>Payments and subscriptions</td><td>Billing contact and payment details. <b>No board content.</b></td><td><span class="pill pill--os">Overseas</span></td></tr>
-          <tr><td><b>The company that hosts our support desk</b></td><td>The server our support desk runs on</td><td>Messages you send us and our replies. <b>No board content</b>, unless you put it in a message.</td><td><span class="pill pill--au">Sydney</span></td></tr>
+          <tr><td><b>The company that hosts our support desk</b></td><td>The server our support desk runs on</td><td>Messages you send us and our replies. <b>No board content</b>, unless you put it in a message.</td><td><span class="pill pill--au">Australia</span></td></tr>
           <tr><td><b>HubSpot</b></td><td>Enquiries and customer records</td><td>Signup contact details and account activity. <b>No board content.</b></td><td><span class="pill pill--os">United States</span></td></tr>
-          <tr><td><b>Deepgram</b><br />only if your board adds Talk to Pam</td><td>Turning speech into words, and Pam's answers into speech</td><td>What you say to Pam, and the words she speaks. <b>This can include board content.</b> We keep no audio, and we tell Deepgram not to train on it.</td><td><span class="pill pill--au">Sydney</span> · US company</td></tr>
+          <tr><td><b>Deepgram</b><br />only if your board adds Talk to Pam</td><td>Turning speech into words, and Pam's answers into speech</td><td>What you say to Pam, and the words she speaks. <b>This can include board content.</b> We keep no audio, and we tell Deepgram not to train on it.</td><td><span class="pill pill--au">Australia</span> · US company</td></tr>
           <tr><td><b>Microsoft Teams or Zoom</b><br />only if your board connects it</td><td>Meetings and transcripts</td><td>What is needed to work with your own Microsoft or Zoom account, which stays under your agreement with them</td><td>Set by your account</td></tr>
         </tbody>
       </table>
@@ -317,13 +317,13 @@
     <p>If you need everything kept in Australia, check where your own Teams or
     Zoom account keeps its data before you connect it.</p>
 
-    <h3>Talk to Pam: speech stays in Sydney</h3>
-    <p>Speech is processed by Deepgram's service in Sydney. Deepgram is a
+    <h3>Talk to Pam: speech stays in Australia</h3>
+    <p>Speech is processed by Deepgram's service in Australia. Deepgram is a
     US company, and it processes its billing details, such as how long a call
     lasted, in the United States. Those details hold no board content.</p>
 
     <h3>Vercel — a note on the difference</h3>
-    <p>Our application runs on Vercel with its compute pinned to Sydney, so
+    <p>Our application runs on Vercel on servers in Australia, so
     your data is <em>processed in Australia</em>. Vercel is a
     US-incorporated company, and its personnel may access systems for support
     and operational purposes. We tell you this because "hosted in Australia"
@@ -479,7 +479,7 @@
     <a href="/contact?about=privacy">Contact us</a></p>
 
     <div class="legal-foot">
-      <p>Version 2.4 · Published 1 January 2027 · Effective 12 January 2027. Version 1.0 applies until then, and we will send you a copy on request. See also our
+      <p>Version 2.5 · Published 1 January 2027 · Effective 12 January 2027. Version 1.0 applies until then, and we will send you a copy on request. See also our
       <a href="/terms">Terms of Service</a>.</p>
     </div>
 
