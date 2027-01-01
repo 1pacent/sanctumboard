@@ -292,3 +292,21 @@ figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 10px; }
   .compare thead th, .compare tr:first-child th { font-size: 12px; }
   .compare small { display: none; }
 }
+
+/* The contact form. */
+.form { margin-top: 26px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+.form > label { display: block; font-weight: 700; margin: 18px 0 6px; }
+.form label span { font-weight: 400; color: var(--ink-soft); }
+.form input:not([type=checkbox]), .form select, .form textarea { width: 100%; min-height: 48px; font: inherit; color: var(--ink); background: #fff; border: 1px solid #7f90a8; border-radius: 10px; padding: 11px 14px; }
+.form textarea { resize: vertical; }
+.form [aria-invalid=true] { border-color: #b3261e; box-shadow: 0 0 0 1px #b3261e; }
+.form__hint { font-size: 15.5px; color: var(--ink-soft); margin-top: 8px; }
+.form__told { background: #fdecea; color: #7a1a14; border-radius: 10px; padding: 12px 16px; margin-bottom: 18px; }
+.form .form__check { display: flex; width: fit-content; align-items: center; gap: 12px; min-height: 56px; margin: 18px 0; padding: 10px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--ground); cursor: pointer; }
+.form__check input { width: 24px; height: 24px; }
+.form .form__check span { color: var(--ink); font-weight: 600; }
+.form__check em { font-style: normal; font-weight: 400; font-size: 15.5px; color: var(--ink-soft); }
+.form .btn { border: 0; cursor: pointer; font-family: inherit; }
+.form .btn:disabled { opacity: .65; cursor: default; }
+.form__trap { position: absolute; left: -9999px; height: 1px; overflow: hidden; }
+#sent h2 { font-size: 26px; }
