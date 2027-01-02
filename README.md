@@ -1,6 +1,6 @@
 # sanctumboard.com
 
-The public shopfront for **SanctumBoard — governance, with proof**.
+The public shopfront for **SanctumBoard — governance, with the evidence**.
 
 Static HTML + CSS (no build step). Deploys anywhere that serves files:
 - **Vercel**: import this repo, framework "Other", no build command, output directory `.` — then add the domains `sanctumboard.com` and `www.sanctumboard.com`.
