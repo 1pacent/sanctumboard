@@ -35,7 +35,7 @@ Test it with `node --test tests/*.mjs`.
 
 Related properties:
 - Live product: https://demo.sanctumboard.com
-- AI governance assessment: https://assess.sanctumboard.com (blocked in Vercel, and not linked from this site until it is ready to sell)
+- Free AI Pulse Check: https://assess.sanctumboard.com (the paid report stays shut until its law references are updated)
 - Documentation: https://docs.sanctumboard.com
 
 The commercial arm is kept separate from the community: nothing on this site
